@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>경매수첩</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b57d0'/%3E%3Cpath d='M9 23V12l7-5 7 5v11h-5v-6h-4v6z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="styles.css?v=fa32b9f2b4">
+<script>window.UI_VER = 'fa32b9f2b4'</script>
+<script type="importmap">{"imports":{"./js/app.js":"./js/app.js?v=fa32b9f2b4","./js/cost.js":"./js/cost.js?v=fa32b9f2b4","./js/due.js":"./js/due.js?v=fa32b9f2b4","./js/edits.js":"./js/edits.js?v=fa32b9f2b4","./js/knowledge.js":"./js/knowledge.js?v=fa32b9f2b4","./js/layer.js":"./js/layer.js?v=fa32b9f2b4","./js/loan.js":"./js/loan.js?v=fa32b9f2b4","./js/map.js":"./js/map.js?v=fa32b9f2b4","./js/market.js":"./js/market.js?v=fa32b9f2b4","./js/parse.js":"./js/parse.js?v=fa32b9f2b4","./js/photos.js":"./js/photos.js?v=fa32b9f2b4","./js/rights.js":"./js/rights.js?v=fa32b9f2b4","./js/score.js":"./js/score.js?v=fa32b9f2b4","./js/seoul.js":"./js/seoul.js?v=fa32b9f2b4","./js/static.js":"./js/static.js?v=fa32b9f2b4","./js/util.js":"./js/util.js?v=fa32b9f2b4","./js/view.js":"./js/view.js?v=fa32b9f2b4"}}</script>
+</head>
+<body>
+<a class="skip" href="#app">본문으로 이동</a>
+<header class="top">
+  <a class="brand" href="#/">경매수첩</a>
+  <nav aria-label="주 메뉴">
+    <a href="#/" data-nav="list">물건</a>
+    <a href="#/calendar" data-nav="calendar">일정</a>
+    <a href="#/guide" data-nav="guide">서류·절차</a>
+    <a href="#/issues" data-nav="issues">권리 이슈</a>
+    <a href="#/settings" data-nav="settings">설정</a>
+  </nav>
+</header>
+<div id="sync" class="sync" role="status" hidden></div>
+<main id="app" tabindex="-1"><p class="pad">불러오는 중입니다.</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<dialog id="pv" aria-label="사진 크게 보기"></dialog>
+<noscript>이 사이트는 자바스크립트가 필요합니다.</noscript>
+<script src="vendor/leaflet.js"></script>
+<script>window.AUC_STATIC = true</script>
+<script type="module" src="js/app.js?v=fa32b9f2b4"></script>
+</body>
+</html>
